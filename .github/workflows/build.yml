@@ -23,7 +23,7 @@ jobs:
       - name: Prepare project from zip
         run: |
           rm -rf app build.gradle.kts settings.gradle.kts gradle.properties
-          unzip -o Shutka_game.zip -d .
+          unzip -o Shutka_game*.zip -d .
 
       - name: Build APK
         run: |
