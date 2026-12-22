@@ -23,7 +23,8 @@ jobs:
       - name: Prepare project from zip
         run: |
           rm -rf app build.gradle.kts settings.gradle.kts gradle.properties
-          unzip -o Shutka_game*.zip -d .
+          rm -f Shutka_game*.zip
+          unzip -o my_ferma*.zip -d .
 
       - name: Build APK
         run: |
@@ -37,5 +38,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Shutka-game-APK
+          name: My-Ferma-APK
           path: app/build/outputs/apk/debug/*.apk
